@@ -1,0 +1,73 @@
+# Miscellaneous
+*.class
+*.log
+*.pyc
+*.swp
+*.tmp
+*.part
+.DS_Store
+Thumbs.db
+.atom/
+.build/
+.buildlog/
+.history
+.svn/
+.swiftpm/
+migrate_working_dir/
+coverage/
+
+# IntelliJ / IDE / Editor
+*.iml
+*.ipr
+*.iws
+.idea/
+.vscode/
+
+# Secrets & Environment (NEVER commit)
+.env
+.env.*
+!.env.example
+key.properties
+*.keystore
+*.jks
+*.p12
+*.pem
+*.key
+.vault_key
+
+# Databases & Local Caches
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+
+# Flutter / Dart / Pub
+**/doc/api/
+**/ios/Flutter/.last_build_id
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.pub-cache/
+.pub/
+/build/
+
+# Android Build Outputs & Gradle Cache
+/android/.gradle/
+/android/local.properties
+/android/captures/
+/android/app/debug/
+/android/app/profile/
+/android/app/release/
+*.apk
+*.aab
+*.ap_
+
+# Symbolication & Obfuscation
+app.*.symbols
+app.*.map.json
+
+# Rust Build Artifacts
+/rust/target/
+**/target/
+**/*.rs.bk

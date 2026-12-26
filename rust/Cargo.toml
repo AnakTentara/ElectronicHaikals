@@ -1,0 +1,3 @@
+[workspace]
+members = ["eh_core", "eh_ai_engine"]
+resolver = "2"
